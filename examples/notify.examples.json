@@ -1,0 +1,20 @@
+{
+  "_comment": "Copy the channels you want into the \"notify\" list of config.json. Secrets go in files (chmod 600), never here.",
+  "notify": [
+    {"name": "team-webhook", "type": "webhook", "url": "https://hooks.example.com/igpost",
+     "secret_file": "/etc/igpost/webhook_secret", "on": ["published", "failed"]},
+
+    {"name": "discord", "type": "discord", "url_file": "/etc/igpost/discord_url"},
+
+    {"name": "slack", "type": "slack", "url_file": "/etc/igpost/slack_url"},
+
+    {"name": "telegram", "type": "telegram", "bot_token_file": "/etc/igpost/telegram_token",
+     "chat_id": "-1001234567890", "on": ["published", "failed", "deferred"]},
+
+    {"name": "whatsapp", "type": "whatsapp_cloud", "phone_number_id": "123456789012345",
+     "token_file": "/etc/igpost/whatsapp_token", "to": ["5511999999999"],
+     "template": {"name": "post_alert", "language": "en"}},
+
+    {"name": "my-own-bridge", "type": "command", "argv": ["/usr/local/bin/send-to-team"], "enabled": false}
+  ]
+}

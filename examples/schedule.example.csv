@@ -1,0 +1,6 @@
+when,type,media,caption,options,status
+2026-12-24 09:00,feed,media/christmas-card.jpg,"Happy holidays from all of us! #holidays",,
+2026-12-24 18:00,story,media/opening-hours.jpg,,,
+2026-12-26 12:00,reels,https://example.com/videos/recap.mp4,"Our year in 60 seconds",,
+2026-12-28 10:00,carousel,media/1.jpg|media/2.jpg|media/3.jpg,"New collection, swipe to see all",,
+2026-12-30 20:00,reels,media/teaser.mp4,"Something is coming...","{""share_to_feed"": false}",skip

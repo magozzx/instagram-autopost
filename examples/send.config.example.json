@@ -1,0 +1,5 @@
+{
+  "host": "myserver",
+  "inbox": "/srv/igpost/inbox",
+  "type": "reels"
+}

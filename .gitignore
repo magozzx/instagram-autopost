@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# never commit secrets or local state
+token
+*.token
+*.env
+igpost.json
+send.config.json
+state/
+inbox/
+public/

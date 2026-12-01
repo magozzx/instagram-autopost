@@ -1,0 +1,9 @@
+[Unit]
+Description=igpost - refresh a 60-day Instagram-login token (does nothing for system-user tokens)
+
+[Timer]
+OnCalendar=weekly
+Persistent=true
+
+[Install]
+WantedBy=timers.target

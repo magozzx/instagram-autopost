@@ -1,0 +1,29 @@
+{
+  "ig_user_id": "",
+  "token_file": "/etc/igpost/token",
+  "api": "auto",
+  "api_version": "v23.0",
+
+  "public_dir": "/var/www/igpost-tmp",
+  "public_url": "https://example.com/igpost-tmp/",
+  "state_dir": "/var/lib/igpost",
+  "inbox_dir": "/srv/igpost/inbox",
+
+  "language": "en",
+  "timezone": "UTC",
+  "daily_cap": 25,
+  "duplicate_days": 7,
+  "caption_footer": "",
+
+  "media": {
+    "fix": true,
+    "fit": "blur",
+    "story_max_seconds": 60,
+    "reels_vertical": true
+  },
+
+  "watch": {"interval": 5, "settle_seconds": 8, "after": "move", "keep_days": 7},
+  "plan": {"max_late_minutes": 180},
+
+  "notify": []
+}

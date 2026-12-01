@@ -1,0 +1,17 @@
+[Unit]
+Description=igpost - publish the rows of the schedule that are due
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=igpost
+Group=igpost
+UMask=0002
+Environment=PYTHONPATH=/opt/igpost
+Environment=IGPOST_CONFIG=/etc/igpost/config.json
+# a local file or the CSV link of a published spreadsheet
+ExecStart=/usr/bin/python3 -m igpost plan --source /etc/igpost/schedule.csv
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/etc/igpost /var/lib/igpost /srv/igpost /var/www/igpost-tmp
+PrivateTmp=true

@@ -1,0 +1,22 @@
+[Unit]
+Description=igpost - publish files dropped in the inbox to Instagram
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=igpost
+Group=igpost
+UMask=0002
+Environment=PYTHONPATH=/opt/igpost
+Environment=IGPOST_CONFIG=/etc/igpost/config.json
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -m igpost watch
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/etc/igpost /var/lib/igpost /srv/igpost /var/www/igpost-tmp
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,15 @@
+[Unit]
+Description=igpost - refresh the access token
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=igpost
+Group=igpost
+Environment=PYTHONPATH=/opt/igpost
+Environment=IGPOST_CONFIG=/etc/igpost/config.json
+ExecStart=/usr/bin/python3 -m igpost token refresh
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/etc/igpost /var/lib/igpost /srv/igpost /var/www/igpost-tmp
+PrivateTmp=true

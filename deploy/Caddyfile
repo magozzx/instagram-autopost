@@ -1,0 +1,9 @@
+# Caddy gets the HTTPS certificate by itself. Replace the domain with yours.
+example.com {
+    handle_path /igpost-tmp/* {
+        root * /var/www/igpost-tmp
+        header X-Robots-Tag "noindex, nofollow"
+        header Cache-Control "no-store"
+        file_server          # no "browse": the folder is never listed
+    }
+}
